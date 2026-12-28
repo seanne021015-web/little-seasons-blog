@@ -42,3 +42,5 @@ section[id]{scroll-margin-top:96px}.nav a{cursor:pointer;padding:.35rem .1rem}he
 .ph::after{content:"";position:absolute;inset:10px;border:1px solid var(--line);border-radius:8px;pointer-events:none}
 .ph.cover-ph{aspect-ratio:16/10;border-radius:12px;font-size:1.35rem;padding:2rem 2.4rem;line-height:1.6}
 .ph-cat{font-family:"Noto Sans TC",sans-serif;font-size:.85rem;letter-spacing:.25em;color:var(--brick)}
+
+figure.cover-fig{margin:0}figure.cover-fig figcaption{font-size:.85rem;margin-top:.4rem}
