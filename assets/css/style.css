@@ -33,3 +33,12 @@ footer{border-top:1px solid var(--line);padding:2rem 1rem;text-align:center;colo
 footer a{margin:0 .4rem}
 @media(max-width:820px){.hero{grid-template-columns:1fr}.grid{grid-template-columns:1fr}.nav{gap:.7rem}.hero h1{font-size:1.9rem}}
 @media(min-width:821px) and (max-width:1024px){.grid{grid-template-columns:repeat(2,1fr)}}
+
+section[id]{scroll-margin-top:96px}.nav a{cursor:pointer;padding:.35rem .1rem}header.site{z-index:50}
+@media(max-width:820px){.nav a{padding:.45rem .15rem}.brand{flex-basis:100%}}
+
+.ph{position:relative;flex-direction:column;gap:.4rem;background:linear-gradient(135deg,#F6F1E3,#EEEAE0 55%,#E9E1CF);color:var(--green)}
+.ph::before{content:"✿";color:var(--brick);font-size:1.3rem;line-height:1}
+.ph::after{content:"";position:absolute;inset:10px;border:1px solid var(--line);border-radius:8px;pointer-events:none}
+.ph.cover-ph{aspect-ratio:16/10;border-radius:12px;font-size:1.35rem;padding:2rem 2.4rem;line-height:1.6}
+.ph-cat{font-family:"Noto Sans TC",sans-serif;font-size:.85rem;letter-spacing:.25em;color:var(--brick)}
